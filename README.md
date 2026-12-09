@@ -160,6 +160,7 @@ SmartThings Edge driver collection running on the SmartThings hub.
 <table>
   <tr>
     <td align="center"><img src="assets/sponsors/qr-toss.svg" width="240" alt="Toss 후원 QR" /></td>
+    <td width="180">&nbsp;</td>
     <td align="center"><a href="https://www.paypal.com/ncp/payment/HG9KNC262PLAC"><img src="assets/sponsors/qr-paypal.svg" width="240" alt="PayPal donation QR" /></a></td>
   </tr>
 </table>
