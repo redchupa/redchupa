@@ -115,9 +115,9 @@ SmartThings Edge driver collection running on the SmartThings hub.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:7F00FF,100:E100FF&text=Hall%20of%20Supporters&fontColor=ffffff&fontSize=38&fontAlignY=38&desc=Thank%20you%20for%20fueling%20the%20side%20projects&descSize=14&descAlignY=62" width="100%" alt="Hall of Supporters" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:7F00FF,100:E100FF&text=Hall%20of%20Supporters&fontColor=ffffff&fontSize=38&fontAlignY=38&desc=Thank%20you%20for%20every%20bit%20of%20support&descSize=14&descAlignY=62" width="100%" alt="Hall of Supporters" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=E100FF&center=true&vCenter=true&width=520&lines=Every+coffee+keeps+an+integration+alive+%E2%98%95;Every+sponsor+ships+the+next+release+%F0%9F%9A%80;%EA%B0%90%EC%82%AC%ED%95%A9%EB%8B%88%EB%8B%A4+%E2%80%94+thank+you!+%F0%9F%92%9C" alt="Thank you" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=E100FF&center=true&vCenter=true&width=520&lines=Thank+you+for+believing+in+my+work+%F0%9F%92%9C;%EC%A7%84%EC%8B%AC%EC%9C%BC%EB%A1%9C+%EA%B0%90%EC%82%AC%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4+%F0%9F%99%8F;I%27ll+keep+building%2C+harder+than+ever+%F0%9F%9A%80" alt="Thank you" />
 
 <table>
   <tr>
@@ -153,8 +153,9 @@ SmartThings Edge driver collection running on the SmartThings hub.
 
 <br /><br />
 
-> **Sponsoring is completely optional.** These projects stay free and open regardless —<br />
-> but every bit of support helps keep the Korean public-data integrations maintained. 💜
+> **Thank you, truly.** Your support means more than you know, and it keeps me going.<br />
+> I promise to work even harder on every project, ship more, and earn the trust you've given me. 💜<br />
+> 보내주신 응원에 진심으로 감사드립니다. 앞으로 더 열심히 하겠습니다!
 
 <a href="https://github.com/sponsors/redchupa"><img src="https://img.shields.io/badge/Become_a_Sponsor-💜-E100FF?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=7F00FF" alt="Become a Sponsor" /></a>
 <a href="https://github.com/sponsors/redchupa"><img src="https://img.shields.io/github/sponsors/redchupa?style=for-the-badge&logo=githubsponsors&label=Sponsors&color=7F00FF&labelColor=1a1a2e" alt="GitHub Sponsors count" /></a>
