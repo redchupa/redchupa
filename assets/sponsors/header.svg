@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Hall of Supporters">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#02040a"/><stop offset="1" stop-color="#061423"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00f0ff"/><stop offset=".5" stop-color="#7cffcb"/><stop offset="1" stop-color="#00a2ff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00f0ff" stop-opacity="0"/><stop offset=".5" stop-color="#00f0ff" stop-opacity=".35"/><stop offset="1" stop-color="#00f0ff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#00f0ff" opacity=".05"/></pattern>
+    <clipPath id="clip"><rect width="1200" height="260" rx="18"/></clipPath>
+    <style>
+      .t{font:800 58px 'Segoe UI','Helvetica Neue',Arial,sans-serif;letter-spacing:10px}
+      .s{font:600 15px ui-monospace,'SFMono-Regular',Consolas,monospace;letter-spacing:6px;fill:#7cffcb}
+      .m{font:500 12px ui-monospace,'SFMono-Regular',Consolas,monospace;letter-spacing:2px;fill:#00f0ff;opacity:.55}
+      .g1{animation:g1 4s infinite steps(1)}
+      .g2{animation:g2 4s infinite steps(1)}
+      @keyframes g1{0%,88%,100%{transform:translate(0,0);opacity:0}90%{transform:translate(-6px,2px);opacity:.8}93%{transform:translate(5px,-2px);opacity:.8}96%{opacity:0}}
+      @keyframes g2{0%,89%,100%{transform:translate(0,0);opacity:0}91%{transform:translate(6px,-1px);opacity:.8}94%{transform:translate(-4px,2px);opacity:.8}97%{opacity:0}}
+      .grid{animation:grid 2s linear infinite}
+      @keyframes grid{from{transform:translateY(0)}to{transform:translateY(24px)}}
+      .blink{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <!-- perspective grid floor -->
+    <g opacity=".45" stroke="#00f0ff" stroke-width="1">
+      <g class="grid">
+        <path d="M0 170H1200M0 182H1200M0 198H1200M0 218H1200M0 242H1200M0 270H1200" opacity=".6"/>
+      </g>
+      <path d="M600 150L-600 300M600 150L-200 300M600 150L200 300M600 150L400 300M600 150L600 300M600 150L800 300M600 150L1000 300M600 150L1400 300M600 150L1800 300" opacity=".5"/>
+    </g>
+    <rect y="0" width="1200" height="170" fill="url(#bg)" opacity=".85"/>
+    <!-- horizon glow -->
+    <rect x="0" y="168" width="1200" height="2" fill="#00f0ff" filter="url(#glow)"/>
+    <!-- corner HUD brackets -->
+    <g fill="none" stroke="#00f0ff" stroke-width="2" opacity=".8">
+      <path d="M24 54V24H54M1146 24H1176V54M24 206V236H54M1146 236H1176V206"/>
+    </g>
+    <text x="48" y="44" class="m">SYS://SPONSORS.LOG</text>
+    <text x="1152" y="44" class="m" text-anchor="end">STATUS: <tspan fill="#7cffcb">ONLINE</tspan><tspan class="blink"> ■</tspan></text>
+    <!-- title with glitch layers -->
+    <g text-anchor="middle">
+      <text x="600" y="118" class="t g1" fill="#ff2e63">HALL OF SUPPORTERS</text>
+      <text x="600" y="118" class="t g2" fill="#00a2ff">HALL OF SUPPORTERS</text>
+      <text x="600" y="118" class="t" fill="url(#neon)" filter="url(#glow)">HALL OF SUPPORTERS</text>
+      <text x="600" y="152" class="s">// THANK YOU FOR EVERY BIT OF SUPPORT //</text>
+    </g>
+    <!-- sweeping scan beam -->
+    <rect x="-300" y="0" width="300" height="260" fill="url(#sweep)">
+      <animate attributeName="x" values="-300;1200" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect width="1200" height="260" fill="url(#scan)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="258" rx="18" fill="none" stroke="#00f0ff" stroke-opacity=".35" stroke-width="2"/>
+</svg>
