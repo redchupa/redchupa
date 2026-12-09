@@ -111,6 +111,60 @@ SmartThings Edge driver collection running on the SmartThings hub.
 
 ---
 
+## 💖 Sponsors
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:7F00FF,100:E100FF&text=Hall%20of%20Supporters&fontColor=ffffff&fontSize=38&fontAlignY=38&desc=Thank%20you%20for%20fueling%20the%20side%20projects&descSize=14&descAlignY=62" width="100%" alt="Hall of Supporters" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=E100FF&center=true&vCenter=true&width=520&lines=Every+coffee+keeps+an+integration+alive+%E2%98%95;Every+sponsor+ships+the+next+release+%F0%9F%9A%80;%EA%B0%90%EC%82%AC%ED%95%A9%EB%8B%88%EB%8B%A4+%E2%80%94+thank+you!+%F0%9F%92%9C" alt="Thank you" />
+
+<table>
+  <tr>
+    <td align="center" width="150">
+      <a href="https://github.com/hyp5587"><img src="https://avatars.githubusercontent.com/hyp5587?s=200" width="88" height="88" alt="hyp5587" /></a><br />
+      <sub><b>💎 hyp5587</b></sub><br />
+      <sub><a href="https://github.com/hyp5587">@hyp5587</a></sub>
+    </td>
+    <td align="center" width="150">
+      <a href="https://github.com/DerekK"><img src="https://avatars.githubusercontent.com/DerekK?s=200" width="88" height="88" alt="Derekk" /></a><br />
+      <sub><b>💎 Derekk</b></sub><br />
+      <sub><a href="https://github.com/DerekK">@DerekK</a></sub>
+    </td>
+    <td align="center" width="150">
+      <a href="https://github.com/PATHBOSS"><img src="https://avatars.githubusercontent.com/PATHBOSS?s=200" width="88" height="88" alt="BOSS" /></a><br />
+      <sub><b>💎 BOSS</b></sub><br />
+      <sub><a href="https://github.com/PATHBOSS">@PATHBOSS</a></sub>
+    </td>
+    <td align="center" width="150">
+      <img src="https://ui-avatars.com/api/?name=Jae+Hwan&size=200&background=7F00FF&color=ffffff&bold=true&rounded=true&font-size=0.36" width="88" height="88" alt="J-Jae-hwan" /><br />
+      <sub><b>💎 J-Jae-hwan</b></sub><br />
+      <sub>Supporter</sub>
+    </td>
+    <td align="center" width="150">
+      <img src="https://ui-avatars.com/api/?name=Na+Ru&size=200&background=E100FF&color=ffffff&bold=true&rounded=true&font-size=0.36" width="88" height="88" alt="J-Na-ru" /><br />
+      <sub><b>💎 J-Na-ru</b></sub><br />
+      <sub>Supporter</sub>
+    </td>
+  </tr>
+</table>
+
+<sub>🙏 <i>...and every anonymous supporter who prefers not to be named.</i></sub>
+
+<br /><br />
+
+> **Sponsoring is completely optional.** These projects stay free and open regardless —<br />
+> but every bit of support helps keep the Korean public-data integrations maintained. 💜
+
+<a href="https://github.com/sponsors/redchupa"><img src="https://img.shields.io/badge/Become_a_Sponsor-💜-E100FF?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=7F00FF" alt="Become a Sponsor" /></a>
+<a href="https://github.com/sponsors/redchupa"><img src="https://img.shields.io/github/sponsors/redchupa?style=for-the-badge&logo=githubsponsors&label=Sponsors&color=7F00FF&labelColor=1a1a2e" alt="GitHub Sponsors count" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=80&section=footer&color=0:7F00FF,100:E100FF" width="100%" alt="" />
+
+</div>
+
+---
+
 ## Connect
 
 <a href="https://github.com/sponsors/redchupa"><img src="https://img.shields.io/badge/Sponsor-❤️-pink?style=for-the-badge" /></a>
