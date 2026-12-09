@@ -122,27 +122,27 @@ SmartThings Edge driver collection running on the SmartThings hub.
 <table>
   <tr>
     <td align="center" width="150">
-      <a href="https://github.com/hyp5587"><img src="https://avatars.githubusercontent.com/hyp5587?s=200" width="88" height="88" alt="hyp5587" /></a><br />
+      <a href="https://github.com/hyp5587"><img src="assets/sponsors/avatar-hyp5587.svg" width="110" height="110" alt="hyp5587" /></a><br />
       <sub><b>◆ hyp5587</b></sub><br />
       <sub><a href="https://github.com/hyp5587">@hyp5587</a></sub>
     </td>
     <td align="center" width="150">
-      <a href="https://github.com/DerekK"><img src="https://avatars.githubusercontent.com/DerekK?s=200" width="88" height="88" alt="Derekk" /></a><br />
+      <a href="https://github.com/DerekK"><img src="assets/sponsors/avatar-derekk.svg" width="110" height="110" alt="Derekk" /></a><br />
       <sub><b>◆ Derekk</b></sub><br />
       <sub><a href="https://github.com/DerekK">@DerekK</a></sub>
     </td>
     <td align="center" width="150">
-      <a href="https://github.com/PATHBOSS"><img src="https://avatars.githubusercontent.com/PATHBOSS?s=200" width="88" height="88" alt="BOSS" /></a><br />
+      <a href="https://github.com/PATHBOSS"><img src="assets/sponsors/avatar-boss.svg" width="110" height="110" alt="BOSS" /></a><br />
       <sub><b>◆ BOSS</b></sub><br />
       <sub><a href="https://github.com/PATHBOSS">@PATHBOSS</a></sub>
     </td>
     <td align="center" width="150">
-      <img src="assets/sponsors/avatar-jae-hwan.svg" width="88" height="88" alt="J-Jae-hwan" /><br />
+      <img src="assets/sponsors/avatar-jae-hwan.svg" width="110" height="110" alt="J-Jae-hwan" /><br />
       <sub><b>◆ J-Jae-hwan</b></sub><br />
       <sub><code>SUPPORTER</code></sub>
     </td>
     <td align="center" width="150">
-      <img src="assets/sponsors/avatar-na-ru.svg" width="88" height="88" alt="J-Na-ru" /><br />
+      <img src="assets/sponsors/avatar-na-ru.svg" width="110" height="110" alt="J-Na-ru" /><br />
       <sub><b>◆ J-Na-ru</b></sub><br />
       <sub><code>SUPPORTER</code></sub>
     </td>
