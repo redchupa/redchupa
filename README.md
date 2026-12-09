@@ -111,40 +111,40 @@ SmartThings Edge driver collection running on the SmartThings hub.
 
 ---
 
-## 💖 Sponsors
+## ⚡ Sponsors
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:7F00FF,100:E100FF&text=Hall%20of%20Supporters&fontColor=ffffff&fontSize=38&fontAlignY=38&desc=Thank%20you%20for%20every%20bit%20of%20support&descSize=14&descAlignY=62" width="100%" alt="Hall of Supporters" />
+<img src="assets/sponsors/header.svg" width="100%" alt="Hall of Supporters" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=E100FF&center=true&vCenter=true&width=520&lines=Thank+you+for+believing+in+my+work+%F0%9F%92%9C;%EC%A7%84%EC%8B%AC%EC%9C%BC%EB%A1%9C+%EA%B0%90%EC%82%AC%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4+%F0%9F%99%8F;I%27ll+keep+building%2C+harder+than+ever+%F0%9F%9A%80" alt="Thank you" />
+<img src="assets/sponsors/thanks.svg" width="620" alt="Thank you for believing in my work. / 진심으로 감사드립니다. / I'll keep building, harder than ever." />
 
 <table>
   <tr>
     <td align="center" width="150">
       <a href="https://github.com/hyp5587"><img src="https://avatars.githubusercontent.com/hyp5587?s=200" width="88" height="88" alt="hyp5587" /></a><br />
-      <sub><b>💎 hyp5587</b></sub><br />
+      <sub><b>◆ hyp5587</b></sub><br />
       <sub><a href="https://github.com/hyp5587">@hyp5587</a></sub>
     </td>
     <td align="center" width="150">
       <a href="https://github.com/DerekK"><img src="https://avatars.githubusercontent.com/DerekK?s=200" width="88" height="88" alt="Derekk" /></a><br />
-      <sub><b>💎 Derekk</b></sub><br />
+      <sub><b>◆ Derekk</b></sub><br />
       <sub><a href="https://github.com/DerekK">@DerekK</a></sub>
     </td>
     <td align="center" width="150">
       <a href="https://github.com/PATHBOSS"><img src="https://avatars.githubusercontent.com/PATHBOSS?s=200" width="88" height="88" alt="BOSS" /></a><br />
-      <sub><b>💎 BOSS</b></sub><br />
+      <sub><b>◆ BOSS</b></sub><br />
       <sub><a href="https://github.com/PATHBOSS">@PATHBOSS</a></sub>
     </td>
     <td align="center" width="150">
-      <img src="https://ui-avatars.com/api/?name=Jae+Hwan&size=200&background=7F00FF&color=ffffff&bold=true&rounded=true&font-size=0.36" width="88" height="88" alt="J-Jae-hwan" /><br />
-      <sub><b>💎 J-Jae-hwan</b></sub><br />
-      <sub>Supporter</sub>
+      <img src="assets/sponsors/avatar-jae-hwan.svg" width="88" height="88" alt="J-Jae-hwan" /><br />
+      <sub><b>◆ J-Jae-hwan</b></sub><br />
+      <sub><code>SUPPORTER</code></sub>
     </td>
     <td align="center" width="150">
-      <img src="https://ui-avatars.com/api/?name=Na+Ru&size=200&background=E100FF&color=ffffff&bold=true&rounded=true&font-size=0.36" width="88" height="88" alt="J-Na-ru" /><br />
-      <sub><b>💎 J-Na-ru</b></sub><br />
-      <sub>Supporter</sub>
+      <img src="assets/sponsors/avatar-na-ru.svg" width="88" height="88" alt="J-Na-ru" /><br />
+      <sub><b>◆ J-Na-ru</b></sub><br />
+      <sub><code>SUPPORTER</code></sub>
     </td>
   </tr>
 </table>
@@ -154,13 +154,13 @@ SmartThings Edge driver collection running on the SmartThings hub.
 <br /><br />
 
 > **Thank you, truly.** Your support means more than you know, and it keeps me going.<br />
-> I promise to work even harder on every project, ship more, and earn the trust you've given me. 💜<br />
+> I promise to work even harder on every project, ship more, and earn the trust you've given me. ⚡<br />
 > 보내주신 응원에 진심으로 감사드립니다. 앞으로 더 열심히 하겠습니다!
 
-<a href="https://github.com/sponsors/redchupa"><img src="https://img.shields.io/badge/Become_a_Sponsor-💜-E100FF?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=7F00FF" alt="Become a Sponsor" /></a>
-<a href="https://github.com/sponsors/redchupa"><img src="https://img.shields.io/github/sponsors/redchupa?style=for-the-badge&logo=githubsponsors&label=Sponsors&color=7F00FF&labelColor=1a1a2e" alt="GitHub Sponsors count" /></a>
+<a href="https://github.com/sponsors/redchupa"><img src="https://img.shields.io/badge/BECOME_A_SPONSOR-00F0FF?style=for-the-badge&logo=githubsponsors&logoColor=00F0FF&labelColor=02040A&color=02040A" alt="Become a Sponsor" /></a>
+<a href="https://github.com/sponsors/redchupa"><img src="https://img.shields.io/github/sponsors/redchupa?style=for-the-badge&logo=githubsponsors&label=Sponsors&color=00F0FF&labelColor=02040A" alt="GitHub Sponsors count" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=80&section=footer&color=0:7F00FF,100:E100FF" width="100%" alt="" />
+<img src="assets/sponsors/footer.svg" width="100%" alt="" />
 
 </div>
 
