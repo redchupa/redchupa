@@ -157,8 +157,20 @@ SmartThings Edge driver collection running on the SmartThings hub.
 > I promise to work even harder on every project, ship more, and earn the trust you've given me. ⚡<br />
 > 보내주신 응원에 진심으로 감사드립니다. 앞으로 더 열심히 하겠습니다!
 
+<table>
+  <tr>
+    <td align="center"><img src="assets/sponsors/qr-toss.svg" width="240" alt="Toss 후원 QR" /></td>
+    <td align="center"><a href="https://www.paypal.com/ncp/payment/HG9KNC262PLAC"><img src="assets/sponsors/qr-paypal.svg" width="240" alt="PayPal donation QR" /></a></td>
+  </tr>
+</table>
+
+<sub><code>TOSS BANK</code> 1000-1261-7813 (우*만) &nbsp;·&nbsp; <code>PAYPAL</code> <a href="https://www.paypal.com/ncp/payment/HG9KNC262PLAC">paypal.com/ncp/payment/HG9KNC262PLAC</a></sub>
+
+<br /><br />
+
 <a href="https://github.com/sponsors/redchupa"><img src="https://img.shields.io/badge/BECOME_A_SPONSOR-00F0FF?style=for-the-badge&logo=githubsponsors&logoColor=00F0FF&labelColor=02040A&color=02040A" alt="Become a Sponsor" /></a>
 <a href="https://github.com/sponsors/redchupa"><img src="https://img.shields.io/github/sponsors/redchupa?style=for-the-badge&logo=githubsponsors&label=Sponsors&color=00F0FF&labelColor=02040A" alt="GitHub Sponsors count" /></a>
+<a href="https://www.paypal.com/ncp/payment/HG9KNC262PLAC"><img src="https://img.shields.io/badge/PAYPAL-7CFFCB?style=for-the-badge&logo=paypal&logoColor=7CFFCB&labelColor=02040A&color=02040A" alt="PayPal" /></a>
 
 <img src="assets/sponsors/footer.svg" width="100%" alt="" />
 
