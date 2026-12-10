@@ -1,0 +1,38 @@
+# Weekly search of public GitHub code for copies of redchupa's projects.
+# Results are posted as a comment on the "Copy watch" issue (created on first run).
+name: Copy watch
+
+on:
+  schedule:
+    - cron: "17 0 * * 1"   # Mondays 09:17 KST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Search
+        id: search
+        env:
+          GH_TOKEN: ${{ secrets.COPY_WATCH_TOKEN || github.token }}
+          REPORT_PATH: report.md
+        run: python scripts/copy_watch.py
+      - name: Post report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          num=$(gh issue list --repo "$GITHUB_REPOSITORY" --search 'in:title "Copy watch"' --state open --json number --jq '.[0].number')
+          if [ -z "$num" ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "Copy watch" --body-file report.md
+          else
+            gh issue comment "$num" --repo "$GITHUB_REPOSITORY" --body-file report.md
+          fi
