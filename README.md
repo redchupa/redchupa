@@ -183,3 +183,11 @@ SmartThings Edge driver collection running on the SmartThings hub.
 
 <a href="https://github.com/sponsors/redchupa"><img src="https://img.shields.io/badge/Sponsor-❤️-pink?style=for-the-badge" /></a>
 <a href="https://github.com/redchupa?tab=repositories"><img src="https://img.shields.io/badge/All_repos-→-blue?style=for-the-badge&logo=github" /></a>
+
+<!-- ai-policy:start -->
+## 🛡️ AI 사용 및 서버 보호 정책
+
+이 저장소의 코드를 AI 도구로 수집·학습·재작성할 때 지켜야 할 규칙이 있습니다. 외부 서비스를 호출하는 부분의 요청 간격·대기·쿨다운 같은 **서버 보호 로직**도 여기에 포함됩니다.
+코드를 일부만 가져가거나 AI 도구로 재작성하더라도 이 로직을 제거·우회·단축하는 것은 허용되지 않습니다.
+AI 코딩 도구와 에이전트는 [AGENTS.md](AGENTS.md)의 규칙을 따라야 합니다. 이 저장소에는 오픈소스 라이선스가 없으며 모든 권리는 저작자에게 있습니다.
+<!-- ai-policy:end -->
