@@ -10,6 +10,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -31,6 +32,26 @@ QUERIES = {
 
 
 def search(q: str, token: str) -> list[dict]:
+    """Code search with back-off: honors Retry-After / rate-limit reset on 403/429."""
+    for attempt in range(4):
+        try:
+            return _search_once(q, token)
+        except urllib.error.HTTPError as err:
+            if err.code not in (403, 429) or attempt == 3:
+                raise
+            wait = err.headers.get("Retry-After")
+            reset = err.headers.get("X-RateLimit-Reset")
+            if wait and wait.isdigit():
+                delay = int(wait)
+            elif reset and reset.isdigit():
+                delay = max(5, int(reset) - int(time.time()) + 2)
+            else:
+                delay = 60 * (attempt + 1)
+            time.sleep(min(delay, 180))
+    return []
+
+
+def _search_once(q: str, token: str) -> list[dict]:
     url = "https://api.github.com/search/code?" + urllib.parse.urlencode({"q": q, "per_page": 100})
     req = urllib.request.Request(url, headers={
         "Authorization": f"Bearer {token}",
@@ -64,7 +85,7 @@ def main() -> int:
             if key in IGNORE_REPOS:
                 continue
             found.setdefault(key, set()).add(f"{label}: [{it.get('path')}]({it.get('html_url')})")
-        time.sleep(8)  # code search allows ~10 requests per minute
+        time.sleep(10)  # code search allows ~10 requests per minute
     lines = ["# Copy watch report", ""]
     if found:
         lines.append(f"Possible copies in **{len(found)}** repositories outside redchupa's account:")
